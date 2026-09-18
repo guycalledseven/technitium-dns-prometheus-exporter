@@ -4,7 +4,6 @@ A lightweight [Prometheus](https://github.com/prometheus/prometheus) exporter fo
 
 
 
-
 Inspired by [pihole-exporter](https://github.com/eko/pihole-exporter) and [Pi-hole Exporter Grafana dashboard](https://grafana.com/grafana/dashboards/10176-pi-hole-exporter/). After migrating from Pi-hole to Technitium, I couldn’t find any exporter that provided the metrics I needed while remaining simple and reliable — so I built one.
 
 ## Design Notes
@@ -143,7 +142,7 @@ scrape_configs:
   - job_name: technitium
     static_configs:
       - targets:
-          - technitium-exporter:9105
+          - technitium_exporter:9105
 ```
 
 ---
@@ -395,7 +394,6 @@ docker run --rm --entrypoint /bin/promtool \
 Available in [repo](grafana/technitium-dns-grafana-dashboard.json) and [Grafana dashboards](https://grafana.com/grafana/dashboards/24555-technitium-dns-exporter/).
 
 ![Technitium DNS Grafana dashboard](grafana/technitium-dns-exporter-grafana-dashboard.png)
-
 
 
 
