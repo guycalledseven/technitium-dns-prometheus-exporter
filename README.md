@@ -85,7 +85,7 @@ Here’s only way I am aware of to generate one:
 
 ## Running with Docker Compose
 
-### With prebuild iamge
+### With prebuilt image
 
 Available images are:
 - linux/amd64
